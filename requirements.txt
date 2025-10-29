@@ -1,0 +1,16 @@
+flask
+numpy
+nibabel
+pydicom
+keras
+matplotlib
+scipy
+werkzeug
+tensorflow>=2.8.0
+segmentation-models-3D
+scikit-learn
+scikit-image
+Pillow
+pandas
+tifffile
+split-folders
